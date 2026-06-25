@@ -54,7 +54,7 @@ class _MyHomePageState extends State<MyHomePage> {
       bottomNavigationBar: StylishBottomBar(
         option: AnimatedBarOptions(
           iconSize: 26,
-          barAnimation: BarAnimation.fade, // just edit this
+          barAnimation: BarAnimation.blink, // just edit this
           iconStyle: IconStyle.animated,
         ),
         fabLocation: StylishBarFabLocation.end,
