@@ -1,4 +1,6 @@
-# StylishBottomBar — Flutter Widget Presentation by Nkem Vincent Nweke
+# StylishBottomBar 
+## Flutter Widget Presentation by Nkem Vincent Nweke
+**Email:** [n.nweke@alustudent.com](n.nweke@alustudent.com)
 
 An animated, customizable bottom navigation bar package for Flutter that replaces the standard `BottomNavigationBar` with multiple built-in animation styles and embedded FAB support.
 
@@ -34,21 +36,24 @@ Docks a `FloatingActionButton` directly into the navigation bar with a notch cut
 
 | blink | drop |
 |:---:|:---:|
-| ![blink](screenshots/blink.png) | ![drop](screenshots/drop.png) |
-| **blink** — icon fades in with a color fill | **drop** — icon drops down into position |
+| <img width="524" height="768" alt="image" src="https://github.com/user-attachments/assets/b107e13a-8bcd-457c-b344-68efb2795a3a" /> | <img width="524" height="768" alt="image" src="https://github.com/user-attachments/assets/127a3922-5aaa-461a-a2cf-aed1978d2672" /> |
+| **blink** - icon fades in with a color fill | **drop** - icon drops down into position |
 
 | fade | liquid |
 |:---:|:---:|
-| ![fade](screenshots/fade.png) | ![liquid](screenshots/liquid.png) |
-| **fade** — smooth opacity transition | **liquid** — ink bubble fills behind icon |
+| <img width="524" height="768" alt="image" src="https://github.com/user-attachments/assets/829ace80-2e0b-45ac-9ce4-8fbce5cbd9fe" /> | <img width="524" height="768" alt="image" src="https://github.com/user-attachments/assets/cbd36928-70db-4583-a278-7383fd2d6447" />
+ |
+| **fade** - smooth opacity transition | **liquid** - ink bubble fills behind icon |
 
 | transform3D |
 |:---:|
-| ![transform3D](screenshots/transform3D.png) |
-| **transform3D** — icon scales and morphs when selected |
+| <img width="524" height="768" alt="image" src="https://github.com/user-attachments/assets/f0208755-164e-459a-89e3-7597cf75f9c2" /> |
+| **transform3D** - icon scales and morphs when selected |
 
 ---
 
 ## Source
 
 Package by [Samrat Saha](https://pub.dev/packages/stylish_bottom_bar) on pub.dev.
+
+## Thank you!!!
